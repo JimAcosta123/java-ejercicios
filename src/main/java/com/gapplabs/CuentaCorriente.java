@@ -1,4 +1,8 @@
 package com.gapplabs;
 
-public class CuentaCorriente {
+public class CuentaCorriente extends Cuenta{
+    @Override
+    public double comisionMensual() {
+        return 12.5;
+    }
 }
